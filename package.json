@@ -1,0 +1,36 @@
+{
+  "name": "night_school_app_dev",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "backend"
+  ],
+  "scripts": {
+    "start": "npm run start --workspace=backend",
+    "build": "npm run build --workspace=backend",
+    "start:dev": "npm run start:dev --workspace=backend",
+    "start:frontend": "cd frontend && npx expo start"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gijaeAhn/NightSchool_Management.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gijaeAhn/NightSchool_Management/issues"
+  },
+  "homepage": "https://github.com/gijaeAhn/NightSchool_Management#readme",
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/react-native": "^0.72.8",
+    "date-fns": "^4.1.0",
+    "helmet": "^8.0.0"
+  },
+  "dependencies": {
+    "@nestjs/core": "^11.0.9",
+    "@nestjs/platform-express": "^11.0.9",
+    "expo": "^53.0.20",
+    "pg": "^8.13.3",
+    "react": "^19.1.1",
+    "react-native": "^0.80.2"
+  }
+}
